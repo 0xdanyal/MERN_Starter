@@ -10,29 +10,6 @@ Reusable MERN boilerplate with authentication, API setup, and a clean project st
 - Zod
 - Helmet, CORS, bcrypt
 
-### Structure
-
-```text
-MERN_Starter/
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── utils/
-│   └── server.js
-│
-└── frontend/
-    └── src/
-        ├── api/
-        ├── components/
-        ├── context/
-        ├── hooks/
-        └── pages/
-```
-
 ### Setup
 
 ```bash
